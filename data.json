@@ -6,7 +6,7 @@
       "name": "Seiko 5 — mostrador preto",
       "caliber": "7009",
       "bph": 21600,
-      "liftAngle": null,
+      "liftAngle": 53,
       "maintenance": [
         {
           "date": "2026-11",
@@ -16,63 +16,21 @@
       "measurements": [
         {
           "id": "HL-001-001",
-          "date": "2026-12-02",
+          "date": "2026-12-04",
+          "time": "15:28",
           "position": null,
-          "rate": 180,
+          "rate": 73.44,
           "amplitude": null,
-          "beatError": null,
-          "status": "reported",
-          "notes": "Marcha aproximada relatada pelo proprietário; corda não totalmente carregada. Método não documentado."
-        },
-        {
-          "id": "HL-001-002",
-          "date": "2026-12-03",
-          "position": "DU",
-          "rate": null,
-          "amplitude": null,
-          "beatError": null,
-          "status": "pending",
-          "notes": "iPhone encostado no vidro; gravação acústica."
-        },
-        {
-          "id": "HL-001-003",
-          "date": "2026-12-03",
-          "position": null,
-          "rate": null,
-          "amplitude": null,
-          "beatError": null,
-          "status": "pending",
-          "notes": "iPhone encostado lateralmente na coroa."
-        },
-        {
-          "id": "HL-001-004",
-          "date": "2026-12-03",
-          "position": "DD",
-          "rate": null,
-          "amplitude": null,
-          "beatError": null,
-          "status": "pending",
-          "notes": "iPhone encostado na tampa traseira."
-        },
-        {
-          "id": "HL-001-005",
-          "date": "2026-12-03",
-          "position": "DU",
-          "rate": null,
-          "amplitude": null,
-          "beatError": null,
-          "status": "pending",
-          "notes": "Repetição com iPhone encostado no vidro."
-        },
-        {
-          "id": "HL-001-006",
-          "date": "2026-12-03",
-          "position": "DU",
-          "rate": null,
-          "amplitude": null,
-          "beatError": null,
-          "status": "pending",
-          "notes": "Relógio e iPhone envolvidos em coberta, apoiados na cama, sem pressão manual."
+          "beatError": 10.5,
+          "status": "estimated",
+          "notes": "Referência inicial (antiga medição 007). Marcha acústica de confiança moderada a alta; BE aparente, não validado mecanicamente. Amplitude não identificável pelo BE isolado; requer tempo de levantamento ou deslocamento angular de referência. Posição não informada. ALAC mono 16 bits/48 kHz; 62,57 s; 359 de 376 picos selecionados.",
+          "frequencyBpm": 360.306,
+          "sampleCount": 3003326,
+          "selectedBeats": 359,
+          "expectedBeats": 376,
+          "quality": "Boa",
+          "amplitudeMethod": "Não determinável pelo beat error isolado",
+          "beatErrorMethod": "Assimetria acústica aparente"
         }
       ]
     }
