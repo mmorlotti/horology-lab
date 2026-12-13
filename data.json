@@ -31,6 +31,25 @@
           "quality": "Boa",
           "amplitudeMethod": "Não determinável pelo beat error isolado",
           "beatErrorMethod": "Assimetria acústica aparente"
+        },
+        {
+          "id": "HL-001-002",
+          "date": "2026-12-13",
+          "time": "20:12",
+          "position": null,
+          "rate": 50.4,
+          "amplitude": null,
+          "beatError": 11,
+          "status": "estimated",
+          "notes": "Marcha candidata média das bandas 10–16 e 16–22 kHz (+47,5 e +53,3 s/d). BE aparente ~11 ms; posição não informada. Amplitude condicional ~218° se separação de picos ~13 ms for tempo de levantamento; não validada, excluída da média de amplitude. ALAC mono 48 kHz, 16 bits.",
+          "frequencyBpm": 360.21,
+          "sampleCount": 1813031,
+          "expectedBeats": 227,
+          "selectedBeats": null,
+          "quality": "Moderada",
+          "amplitudeConditional": 218,
+          "amplitudeMethod": "Hipótese de tempo de levantamento ~13 ms; BE isolado insuficiente",
+          "beatErrorMethod": "Separação de máximos da envoltória de fase"
         }
       ]
     }
