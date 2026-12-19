@@ -50,6 +50,28 @@
           "amplitudeConditional": 218,
           "amplitudeMethod": "Hipótese de tempo de levantamento ~13 ms; BE isolado insuficiente",
           "beatErrorMethod": "Separação de máximos da envoltória de fase"
+        },
+        {
+          "id": "HL-001-003",
+          "date": "2026-12-19",
+          "time": "11:11",
+          "position": null,
+          "rate": -194.94,
+          "amplitude": null,
+          "beatError": 10.99,
+          "status": "estimated",
+          "notes": "339 picos selecionados de ~366 batidas esperadas; ajuste linear com paridade, marcha -194,94 s/d. BE acústico aparente 10,99 ms (intervalos medianos 178 e 156 ms). Possíveis tempos de levantamento 19,5 ms (145°) e 16 ms (177°); outro pico a 31 ms (92°), eventos mecânicos não identificados; amplitude não validada. ALAC mono 16 bits/48 kHz; 61,10 s; posição e carga não informadas.",
+          "frequencyBpm": 359.18775,
+          "sampleCount": 2932800,
+          "expectedBeats": 366,
+          "selectedBeats": 339,
+          "quality": "Boa para marcha; amplitude inconclusiva",
+          "amplitudeConditionalRange": [
+            145,
+            177
+          ],
+          "amplitudeMethod": "Tempos candidatos de levantamento de 16 e 19,5 ms; hipótese alternativa de 31 ms implica 92°. BE isolado insuficiente.",
+          "beatErrorMethod": "Assimetria acústica aparente por ajuste linear com paridade"
         }
       ]
     }
