@@ -72,6 +72,28 @@
           ],
           "amplitudeMethod": "Tempos candidatos de levantamento de 16 e 19,5 ms; hipótese alternativa de 31 ms implica 92°. BE isolado insuficiente.",
           "beatErrorMethod": "Assimetria acústica aparente por ajuste linear com paridade"
+        },
+        {
+          "id": "HL-001-004",
+          "date": "2026-12-19",
+          "time": "11:18",
+          "position": null,
+          "rate": 681.17,
+          "amplitude": null,
+          "beatError": 6.09,
+          "status": "estimated",
+          "notes": "Após ajuste da marcha relatado pelo proprietário. ALAC mono, 48 kHz, 16 bits; 19,78 s. Ajuste robusto dos picos na banda 10–16 kHz; 94 picos selecionados de ~120 esperados; segmentos apontam +662 a +696 s/d. BE aparente 6,09 ms; possível troca de evento acústico entre tic e tac. Amplitude condicional 175–181° se 15,5–16 ms forem levantamento; alternativa 25,5–26 ms implica 108–111°. Não validada. Posição e carga não informadas.",
+          "frequencyBpm": 362.83820833333334,
+          "sampleCount": 949273,
+          "expectedBeats": 120,
+          "selectedBeats": 94,
+          "quality": "Moderada a boa para marcha; BE/amplitude inconclusivos",
+          "amplitudeConditionalRange": [
+            175,
+            181
+          ],
+          "amplitudeMethod": "Tempos candidatos 15,5–16 ms; alternativa 25,5–26 ms. BE isolado insuficiente.",
+          "beatErrorMethod": "Assimetria acústica aparente por ajuste robusto com paridade"
         }
       ]
     }
